@@ -1,0 +1,22 @@
+#actor{
+    margin-top: 50px;
+    .actor{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        overflow-y: scroll;
+        &--block{
+            h1{
+                font-size: 20px;
+            }
+            // img{
+            //     display: flex;
+            //     align-items: center;
+            //     justify-content: center;
+                
+            //     // width: 200px;
+            //     // height: 200px;
+            // }
+        } 
+    }
+}

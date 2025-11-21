@@ -1,0 +1,38 @@
+#footer {
+    background: #032139;
+    padding: 50px 0;
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      &--logo {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 30px;
+        button {
+          color: #06b4e4;
+          background: white;
+          font-size: 22px;
+          width: 350px;
+          height: 60px;
+          border-radius: 10px;
+        }
+      }
+      &--nav {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        h3 {
+          color: white;
+          text-transform: uppercase;
+          font-weight: 400;
+          font-size: 22px;
+        }
+        a {
+          font-size: 18px;
+          color: rgba(255, 255, 255, 0.696);
+        }
+      }
+    }
+}

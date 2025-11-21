@@ -1,0 +1,46 @@
+#favorite{
+    margin-top: 60px;
+    margin-bottom: 50px;
+    .favorite{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2pc;
+        &--block{
+            position: relative;
+            border: 2px solid black;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+            justify-content: center;
+            width: 350px;
+            height: 450px;
+            
+            img{
+                object-fit: cover;
+                width: 350px;
+                height: 365px;
+                border-radius: 10px;
+                margin-bottom: 20px;
+            }
+            h1{
+                font-size: 20px;
+                font-weight: 300;
+            }
+            h2{
+                font-size: 20px;
+                font-weight: 300;
+            }
+.deleat{
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 33px;
+    color: red;
+}
+        }
+    }
+}
