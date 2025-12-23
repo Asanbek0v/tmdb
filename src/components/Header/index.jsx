@@ -27,7 +27,7 @@ const Header = () => {
     <header id="header">
       <div className="container">
         <div className="header">
-          {/* NAVIGATION */}
+
           <div className="header--nav">
             <img src={header} alt="logo" width={200} />
 
@@ -45,7 +45,6 @@ const Header = () => {
             </button>
           </div>
 
-          {/* SEARCH BLOCK */}
           <div className="header--search">
             <select
               onChange={(e) => setLanguage(e.target.value)}
