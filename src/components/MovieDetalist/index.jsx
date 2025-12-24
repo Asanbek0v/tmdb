@@ -3,7 +3,7 @@ import React, { useContext, useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import { API } from "../../api_key";
 import Actor from "../Actors";
-import Treiler from "../treiler";
+import Treiler from "../Treiler";
 import { TfiMenuAlt } from "react-icons/tfi";
 import { FcLike } from "react-icons/fc";
 import { CiBookmark, CiVideoOn } from "react-icons/ci";
@@ -33,7 +33,7 @@ const MovieDetail = () => {
     localStorage.setItem("todo", JSON.stringify(res));
   };
   function addToFavorite(data) {
-    let res = JSON.parse(localStorage.getItem("todo")) || []
+    let res = JSON.parse(localStorage.getItem("todo")) || [];
     res.push(data);
     localStorage.setItem("todo", JSON.stringify(res));
     setFavorite(res);
